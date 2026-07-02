@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arada Buasim | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <aside class="sidebar-card">
+      <div class="sidebar-top">
+        <img class="profile-image" src="S__37339138.jpg" alt="Arada Buasim profile picture" />
+        <div class="profile-content">
+          <p class="eyebrow">Computer Science Student</p>
+          <h1>Arada Buasim</h1>
+          <p class="profile-tagline">Hello, nice to meet you.</p>
+        </div>
+      </div>
+      <div class="profile-details">
+        <section class="contact-list">
+          <a href="#" class="contact-item">
+            <span>📍</span>
+            <span>Udon Thani, Thailand</span>
+          </a>
+          <a href="mailto:68040249129@udru.ac.th" class="contact-item">
+            <span>📧</span>
+            <span>68040249129@udru.ac.th</span>
+          </a>
+          <a href="https://github.com/68040249129-dev" class="contact-item" target="_blank" rel="noreferrer">
+            <span>🐙</span>
+            <span>github.com/68040249129-dev</span>
+          </a>
+        </section>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section class="intro-panel">
+        <div class="section-heading">
+          <span class="section-label">About</span>
+          <h2>สวัสดี! ฉันชื่อ Arada Buasim <img class="emoji-inline" src="https://static.xx.fbcdn.net/images/emoji.php/v9/tfa/1/16/1f44b.png" alt="wave" /></h2>
+        </div>
+        <p class="intro-text">ฉันกำลังศึกษาและสร้างผลงานด้านซอฟต์แวร์ด้วยความสนใจในการออกแบบและเทคโนโลยีใหม่ๆ</p>
+        <ul class="bio-list">
+          <li>💻 นักศึกษาวิทยาการคอมพิวเตอร์</li>
+          <li>🚀 กำลังเรียนรู้การเขียนโค้ดและพัฒนาแอปพลิเคชัน</li>
+          <li>🎨 สนใจการออกแบบและเทคโนโลยีใหม่ๆ</li>
+        </ul>
+      </section>
+
+      <section class="projects-panel">
+        <div class="section-heading">
+          <span class="section-label">Portfolio</span>
+          <h2>Showcase Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Portfolio Website</h3>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <p>เว็บไซต์พอร์ตโฟลิโอส่วนตัวที่แสดงผลงานและประวัติส่วนตัวในธีมมืด</p>
+            <a href="#" class="project-link">View Project</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Task Manager App</h3>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <p>แอปจัดการงานที่ช่วยให้ติดตามกิจกรรมและวางแผนงานประจำวันได้ง่ายขึ้น</p>
+            <a href="#" class="project-link">View Project</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>E-commerce Concept</h3>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+            </div>
+            <p>แนวคิดแพลตฟอร์มอีคอมเมิร์ซเพื่อฝึกการออกแบบหน้าร้านและระบบจัดการสินค้า</p>
+            <a href="#" class="project-link">View Project</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Weather Dashboard</h3>
+              <span class="tag">API</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <p>แดชบอร์ดสภาพอากาศที่แสดงข้อมูลเรียลไทม์ผ่าน API พร้อมการออกแบบที่อ่านง่าย</p>
+            <a href="#" class="project-link">View Project</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="graph-panel">
+        <div class="section-heading">
+          <span class="section-label">Activity</span>
+          <h2>Contribution Graph</h2>
+        </div>
+        <p class="graph-description">สรุปการมีส่วนร่วมโค้ดของปีนี้</p>
+        <div class="contribution-summary"></div>
+        <div class="contribution-grid" aria-label="Contribution graph">
+          ${Array.from({ length: 56 }, (_, i) => `<span class="contribution-square" data-count="${Math.floor(Math.random() * 5)}" aria-label="Contributions"></span>`).join('')}
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
